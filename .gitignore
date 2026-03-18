@@ -1,0 +1,49 @@
+# MATLAB
+*.m~
+*.mat
+*.asv
+*.p
+*.mex*
+*.log
+
+# LaTeX
+*.aux
+*.log
+*.toc
+*.out
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.bbl
+*.blg
+*.brf
+*.idx
+*.ilg
+*.ind
+*.pdf
+*.ps
+*.dvi
+*.thm
+*.tmp
+*.swp
+*.bak
+*.backup
+*.spl
+*.run.xml
+*.gz
+*.xdv
+*.nav
+*.snm
+*.vrb
+*.eps
+*.svg
+*.tex~
+*.sty~
+
+# Images
+DocumentazioneLaTex/images/
+
+# VS Code
+.vscode/
